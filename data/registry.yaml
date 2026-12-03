@@ -38,6 +38,7 @@ areas:
   - Performance Tools
   - Plasma Physics & MHD
   - Programming Models Research
+  - Radio Astronomy
 
 # Libraries a project builds on: Kokkos ecosystem subprojects and common
 # third-party libraries. Any project registered in this registry can be listed
